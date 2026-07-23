@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Data & outputs (keep local; do not upload raw EEG)
+data/
+*.edf
+*.bdf
+*.gdf
+*.mat
+*.fif
+*.set
+*.npz
+*.npy
+*.h5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# Logs / caches
+*.log
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
